@@ -1,0 +1,48 @@
+{
+  "reason_json": {
+    "crop": "टमाटर",
+    "likely_issue": "पछेती झुलसा (Late Blight)",
+    "confidence": "high",
+    "evidence_in_photo": "पत्ते के किनारों पर बड़े गहरे पानी-भीगे जैसे भूरे धब्बे और नमी के साथ सफेद फफूंद जैसी परत दिख रही है।",
+    "low_cost_treatment": [
+      "खराब पत्तों को तुरंत हटाकर खेत से बाहर दबा दें।",
+      "खेत में पानी जमा न होने दें और नमी में पत्तों को बार-बार न छुएं।"
+    ],
+    "do_today": "प्रभावित पत्तों को हटाएं और खेत की जल निकासी साफ रखें।",
+    "avoid": "बारिश से पहले किसी भी तरह का छिड़काव न करें। गीले पत्तों के बीच काम करने से बचें।",
+    "weather_note": "आज छिड़काव न करें — अगले 48 घंटों में बारिश की संभावना (80%) अधिक है। दवा बह सकती है।",
+    "when_to_consult_expert": "पछेती झुलसा तेजी से फैलता है; नजदीकी KVK या किसान कॉल सेंटर 1551 पर तुरंत सलाह लें।",
+    "kb_refs": [
+      "tomato_late_blight"
+    ]
+  },
+  "spoken_text": "टमाटर में पछेती झुलसा के लक्षण दिख रहे हैं। आज कोई भी छिड़काव न करें क्योंकि अगले 48 घंटों में बारिश की संभावना अधिक है। खराब पत्ते हटाएं और 1551 या KVK से पूछें।",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 80,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 80
+      }
+    ],
+    "temp_max_c": [
+      24.0
+    ],
+    "wind_max_kmh": [
+      12.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "hi",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": true,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "reason_json": {
+    "crop": "अज्ञात",
+    "likely_issue": "स्पष्ट नहीं (फोटो धुंधली और अंधेरी है)",
+    "confidence": "low",
+    "evidence_in_photo": "फोटो में बहुत अधिक धुंधलापन और कम रोशनी है, जिससे पत्ते के धब्बे या फसल की पहचान साफ नहीं दिख रही है।",
+    "low_cost_treatment": [],
+    "do_today": "फोटो साफ नहीं है या फसल पहचानी नहीं जा सकी। दिन की तेज रोशनी में प्रभावित पत्ते के करीब से एक स्थिर, साफ फोटो दोबारा लें।",
+    "avoid": "बिना पक्की पहचान के कोई भी छिड़काव न करें।",
+    "weather_note": "अगले 48 घंटों में बारिश की संभावना 15% है।",
+    "when_to_consult_expert": "1551 पर कॉल करें या KVK जाएं।",
+    "kb_refs": []
+  },
+  "spoken_text": "फोटो धुंधली और अंधेरी होने के कारण समस्या की पक्की पहचान नहीं हो पाई है। कृपया दिन की रोशनी में पत्ते के पास से साफ फोटो दोबारा लें या किसान कॉल सेंटर 1551 पर बात करें।",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 15,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 15
+      }
+    ],
+    "temp_max_c": [
+      30.0
+    ],
+    "wind_max_kmh": [
+      8.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "hi",
+  "flags": {
+    "low_confidence": true,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

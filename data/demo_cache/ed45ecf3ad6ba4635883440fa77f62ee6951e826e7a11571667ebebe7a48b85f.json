@@ -1,0 +1,46 @@
+{
+  "reason_json": {
+    "crop": "Wheat",
+    "likely_issue": "Yellow Stripe Rust",
+    "confidence": "high",
+    "evidence_in_photo": "Narrow parallel rows of bright yellow-orange powdery rust pustules are visible along the wheat leaf veins.",
+    "low_cost_treatment": [
+      "Mark early infection hotspots first and avoid brushing against healthy plots afterward.",
+      "Avoid excess nitrogen or late heavy irrigation."
+    ],
+    "do_today": "Inspect shaded field borders for spread and alert your local KVK officer.",
+    "avoid": "Do not walk straight from rusted patches into healthy fields.",
+    "weather_note": "High wind (18 km/h) expected — avoid spraying due to spray drift risk.",
+    "when_to_consult_expert": "Yellow rust spreads fast by wind; call 1551 or visit your KVK promptly and read any recommended product label.",
+    "kb_refs": []
+  },
+  "spoken_text": "Your wheat leaves show yellow stripe rust along the veins. High wind is expected, so avoid spraying due to drift risk, and contact your local KVK or call 1551 promptly.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 10,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 10
+      }
+    ],
+    "temp_max_c": [
+      22.0
+    ],
+    "wind_max_kmh": [
+      18.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": true,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

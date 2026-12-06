@@ -1,0 +1,47 @@
+{
+  "reason_json": {
+    "crop": "धान (Rice)",
+    "likely_issue": "पत्ती का झोंका रोग (Rice Leaf Blast)",
+    "confidence": "high",
+    "evidence_in_photo": "धान की लंबी पत्ती पर बीच में राख जैसा सलेटी और किनारों पर गहरे भूरे रंग के नाव जैसे (spindle-shaped) धब्बे साफ दिख रहे हैं।",
+    "low_cost_treatment": [
+      "खेत में अधिक यूरिया (नाइट्रोजन) खाद तुरंत न डालें, इससे रोग तेजी से बढ़ता है।",
+      "खेत में बहुत गहरा पानी या पूरी तरह सूखा न रखें; हल्की नमी संतुलित रखें।",
+      "मेड़ों के आसपास उगे रोगी खरपतवार साफ करें।"
+    ],
+    "do_today": "यूरिया की अतिरिक्त खुराक रोकें और खेत की मेड़ों के खरपतवार साफ करें।",
+    "avoid": "बिना जांच के यूरिया खाद न डालें।",
+    "weather_note": "अगले 48 घंटों में बारिश की संभावना 35% है।",
+    "when_to_consult_expert": "यदि बालियों या गांठ पर धब्बे दिखें तो किसी भी दवा के लेबल की जानकारी के लिए KVK या 1551 पर कॉल करें।",
+    "kb_refs": []
+  },
+  "spoken_text": "धान की पत्ती पर झोंका रोग के नाव जैसे धब्बे दिख रहे हैं। आज यूरिया खाद डालना रोकें और मेड़ों के खरपतवार साफ करें। सही उपचार के लिए KVK या 1551 से सलाह लें।",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 35,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 35
+      }
+    ],
+    "temp_max_c": [
+      28.0
+    ],
+    "wind_max_kmh": [
+      10.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "hi",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "reason_json": {
+    "crop": "Tomato",
+    "likely_issue": "Tomato Leaf Curl Virus (ToLCV)",
+    "confidence": "medium",
+    "evidence_in_photo": "Young upper tomato leaves show upward cupping, crinkling, and pale yellowing along the margins.",
+    "low_cost_treatment": [
+      "Uproot and remove severely stunted infected plants early so whiteflies do not spread it.",
+      "Place yellow sticky traps around the crop canopy to monitor whiteflies.",
+      "Keep field bunds free of host weeds."
+    ],
+    "do_today": "Check leaf undersides for tiny whiteflies and set up yellow sticky traps.",
+    "avoid": "Do not handle healthy plants right after touching severely curled shoots.",
+    "weather_note": "Low rain chance (15%) over the next 48 hours.",
+    "when_to_consult_expert": "Consult your local KVK or call 1551 if curling spreads across more rows.",
+    "kb_refs": [
+      "tomato_leaf_curl"
+    ]
+  },
+  "spoken_text": "Your tomato shoot shows leaf curl symptoms. Check undersides of young leaves for whiteflies today and install yellow sticky traps. Call 1551 or visit your KVK if more plants are affected.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 15,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 15
+      }
+    ],
+    "temp_max_c": [
+      31.0
+    ],
+    "wind_max_kmh": [
+      8.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

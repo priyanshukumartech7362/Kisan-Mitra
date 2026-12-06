@@ -1,0 +1,48 @@
+{
+  "reason_json": {
+    "crop": "Tomato",
+    "likely_issue": "Late Blight",
+    "confidence": "high",
+    "evidence_in_photo": "Large dark water-soaked patches spreading along the leaf margins with damp foliage and whitish edge growth.",
+    "low_cost_treatment": [
+      "Remove and bury badly infected leaves away from the crop.",
+      "Stop overhead irrigation and keep field drainage clear."
+    ],
+    "do_today": "Do not spray today — high chance of rain (80%) in the next 48 hours.",
+    "avoid": "Avoid spraying before expected rain. Do not work among wet plants.",
+    "weather_note": "Do not spray today — high chance of rain (80%) in the next 48 hours.",
+    "when_to_consult_expert": "Late blight spreads quickly in cool wet weather; contact your local KVK or call 1551 promptly.",
+    "kb_refs": [
+      "tomato_late_blight"
+    ]
+  },
+  "spoken_text": "Your tomato leaf shows late blight symptoms. Do not spray today because rain probability is high over the next 48 hours. Remove infected leaves safely and call 1551 or visit your KVK.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 80,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 80
+      }
+    ],
+    "temp_max_c": [
+      24.0
+    ],
+    "wind_max_kmh": [
+      12.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": true,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "reason_json": {
+    "crop": "Rice (Paddy)",
+    "likely_issue": "Rice Leaf Blast",
+    "confidence": "high",
+    "evidence_in_photo": "Diamond or spindle-shaped lesions with grayish-white centers and dark brown margins are clearly visible on the paddy leaf.",
+    "low_cost_treatment": [
+      "Pause top-dressing extra nitrogen/urea fertilizer, as excess nitrogen worsens blast.",
+      "Maintain steady shallow water rather than letting the field dry out completely.",
+      "Remove grassy host weeds along field bunds."
+    ],
+    "do_today": "Hold off on extra urea application and clear weeds along field bunds.",
+    "avoid": "Do not apply excess nitrogen fertilizer while leaf spots are active.",
+    "weather_note": "Moderate cloud/rain chance (35%) over the next 48 hours.",
+    "when_to_consult_expert": "If lesions appear on nodes or panicle necks, consult your local KVK or call 1551 and always read product labels.",
+    "kb_refs": []
+  },
+  "spoken_text": "Your paddy leaf shows diamond-shaped rice blast lesions. Pause extra urea fertilizer today and clear weeds along the bunds. Contact your local KVK or call 1551 for approved management.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 35,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 35
+      }
+    ],
+    "temp_max_c": [
+      28.0
+    ],
+    "wind_max_kmh": [
+      10.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

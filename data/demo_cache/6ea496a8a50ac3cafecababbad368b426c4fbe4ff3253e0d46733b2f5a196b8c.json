@@ -1,0 +1,43 @@
+{
+  "reason_json": {
+    "crop": "Unknown",
+    "likely_issue": "Inconclusive (blurry dark photo)",
+    "confidence": "low",
+    "evidence_in_photo": "Heavy motion blur and low light obscure individual leaves and symptoms.",
+    "low_cost_treatment": [],
+    "do_today": "The photo is unclear, shows no plant leaf, or cannot be diagnosed safely. Please take a close-up, steady photo of the affected leaf in bright daylight.",
+    "avoid": "Do not apply any spray without confirming the issue.",
+    "weather_note": "48h max rain chance: 15%.",
+    "when_to_consult_expert": "Call 1551 or consult your local KVK.",
+    "kb_refs": []
+  },
+  "spoken_text": "The photo is too blurry and dim for a safe diagnosis. Please take a steady close-up photo in bright daylight or call 1551 for expert help.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 15,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 15
+      }
+    ],
+    "temp_max_c": [
+      30.0
+    ],
+    "wind_max_kmh": [
+      8.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": true,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

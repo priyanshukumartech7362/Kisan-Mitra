@@ -1,0 +1,49 @@
+{
+  "reason_json": {
+    "crop": "टमाटर",
+    "likely_issue": "अगेती झुलसा (Early Blight)",
+    "confidence": "high",
+    "evidence_in_photo": "पत्ते पर गहरे भूरे रंग के गोल छल्लेदार धब्बे और किनारे पर हल्का पीलापन साफ दिखाई दे रहा है।",
+    "low_cost_treatment": [
+      "सबसे ज्यादा प्रभावित निचले पत्तों को तोड़कर खेत से दूर नष्ट करें।",
+      "पत्तों के ऊपर से पानी न डालें; सुबह के समय जड़ के पास सिंचाई करें।",
+      "पौधों के बीच हवा का बहाव बनाए रखने के लिए खरपतवार साफ रखें।"
+    ],
+    "do_today": "प्रभावित निचले पत्ते सावधानी से हटाएं और जड़ के पास हल्की सिंचाई करें।",
+    "avoid": "शाम के समय पत्तों को गीला न करें।",
+    "weather_note": "अगले 48 घंटों में बारिश की संभावना कम (20%) है, मौसम सामान्य है।",
+    "when_to_consult_expert": "यदि धब्बे ऊपरी पत्तों या फल पर फैलें, तो नजदीकी KVK से संपर्क करें या 1551 पर कॉल करें।",
+    "kb_refs": [
+      "tomato_early_blight"
+    ]
+  },
+  "spoken_text": "टमाटर के पत्ते पर अगेती झुलसा के लक्षण दिख रहे हैं। आज प्रभावित निचले पत्ते हटा दें और जड़ के पास सुबह पानी दें। अगले 48 घंटे बारिश की संभावना कम है।",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 20,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 20
+      }
+    ],
+    "temp_max_c": [
+      29.0
+    ],
+    "wind_max_kmh": [
+      9.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "hi",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

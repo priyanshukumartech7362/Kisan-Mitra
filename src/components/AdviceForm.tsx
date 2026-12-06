@@ -172,20 +172,33 @@ export const AdviceForm: React.FC<AdviceFormProps> = ({
 
         {demoSamples.length > 0 && (
           <div className="mt-3">
-            <p className="text-xs font-medium text-[#4b5d4e] mb-1.5">
+            <p className="text-xs font-medium text-[#4b5d4e] mb-2">
               {t(language, "demo_presets_label")}
             </p>
-            <div className="flex flex-wrap gap-2">
-              {demoSamples.map((sample) => (
-                <button
-                  key={sample.id}
-                  type="button"
-                  onClick={() => onSelectDemoSample(sample)}
-                  className="min-h-[40px] px-3 py-1.5 text-xs font-medium rounded-lg border border-[#cfd8cc] bg-[#f6f7f3] hover:bg-[#e8efe6] text-[#1f3021] transition-colors text-left"
-                >
-                  {language === "hi" || language === "mr" ? sample.labelHi : sample.labelEn}
-                </button>
-              ))}
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+              {demoSamples.map((sample) => {
+                const label = language === "hi" || language === "mr" ? sample.labelHi : sample.labelEn;
+                return (
+                  <button
+                    key={sample.id}
+                    type="button"
+                    onClick={() => onSelectDemoSample(sample)}
+                    className="group rounded-xl border border-[#cfd8cc] bg-[#f6f7f3] hover:bg-[#e8efe6] hover:border-[#1b5e20] p-1.5 text-left transition-colors cursor-pointer flex flex-col gap-1.5"
+                  >
+                    <div className="w-full aspect-[4/3] rounded-lg overflow-hidden bg-[#e4ece2]">
+                      <img
+                        src={sample.imageUrl}
+                        alt={label}
+                        referrerPolicy="no-referrer"
+                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform"
+                      />
+                    </div>
+                    <span className="text-[11px] leading-tight font-semibold text-[#1f3021] px-0.5 line-clamp-2">
+                      {label}
+                    </span>
+                  </button>
+                );
+              })}
             </div>
           </div>
         )}

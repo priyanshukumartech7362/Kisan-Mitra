@@ -1,0 +1,46 @@
+{
+  "reason_json": {
+    "crop": "गेहूं (Wheat)",
+    "likely_issue": "पीला रतुआ (Wheat Yellow Stripe Rust)",
+    "confidence": "high",
+    "evidence_in_photo": "गेहूं की हरी पत्तियों की नसों के साथ सीधी कतारों में चमकदार पीले-नारंगी पाउडर जैसे दाने दिखाई दे रहे हैं।",
+    "low_cost_treatment": [
+      "खेत के सबसे पहले प्रभावित हिस्सों की पहचान करें और स्वस्थ हिस्सों में जाने से पहले कपड़े व हाथ साफ करें।",
+      "अतिरिक्त सिंचाई या अधिक नाइट्रोजन देने से बचें।"
+    ],
+    "do_today": "खेत के किनारे और छाया वाले हिस्सों की जांच करें और स्थानीय KVK को सूचना दें।",
+    "avoid": "पीले पाउडर वाले पौधों को छूकर पूरे खेत में न घूमें ताकि रोग न फैले।",
+    "weather_note": "तेज हवा (18 किमी/घंटा) के कारण छिड़काव न करें, हवा में दवा उड़ सकती है।",
+    "when_to_consult_expert": "पीला रतुआ हवा से तेजी से फैलता है; तुरंत नजदीकी KVK या 1551 पर संपर्क करें और दवा के लेबल की जांच करें।",
+    "kb_refs": []
+  },
+  "spoken_text": "गेहूं की पत्तियों पर पीला रतुआ के कतारबद्ध दाने दिख रहे हैं। तेज हवा के कारण आज छिड़काव न करें और संक्रमित पत्तों को छूकर पूरे खेत में न घूमें। तुरंत KVK या 1551 पर संपर्क करें।",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 10,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 10
+      }
+    ],
+    "temp_max_c": [
+      22.0
+    ],
+    "wind_max_kmh": [
+      18.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "hi",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": true,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

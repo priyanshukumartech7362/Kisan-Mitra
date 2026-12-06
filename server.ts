@@ -32,20 +32,38 @@ const DEMO_SAMPLE_FILES: Record<string, { id: string; file: string; labelHi: str
   sample_early_blight: {
     id: "sample_early_blight",
     file: "sample_early_blight.jpg",
-    labelHi: "टमाटर — अगेती झुलसा (नमूना)",
-    labelEn: "Tomato — Early Blight (sample)",
+    labelHi: "टमाटर — अगेती झुलसा",
+    labelEn: "Tomato — Early Blight",
   },
   sample_late_blight_rain: {
     id: "sample_late_blight_rain",
     file: "sample_late_blight_rain.jpg",
-    labelHi: "टमाटर — पछेती झुलसा + बारिश (नमूना)",
-    labelEn: "Tomato — Late Blight + Rain (sample)",
+    labelHi: "टमाटर — पछेती झुलसा + बारिश",
+    labelEn: "Tomato — Late Blight + Rain",
+  },
+  sample_tomato_leaf_curl: {
+    id: "sample_tomato_leaf_curl",
+    file: "sample_tomato_leaf_curl.jpg",
+    labelHi: "टमाटर — पर्ण कुंचन",
+    labelEn: "Tomato — Leaf Curl",
+  },
+  sample_rice_blast: {
+    id: "sample_rice_blast",
+    file: "sample_rice_blast.jpg",
+    labelHi: "धान — पत्ती का झोंका",
+    labelEn: "Rice — Leaf Blast",
+  },
+  sample_wheat_rust: {
+    id: "sample_wheat_rust",
+    file: "sample_wheat_rust.jpg",
+    labelHi: "गेहूं — पीला रतुआ + हवा",
+    labelEn: "Wheat — Yellow Rust + Wind",
   },
   sample_blurry_unclear: {
     id: "sample_blurry_unclear",
     file: "sample_blurry_unclear.jpg",
-    labelHi: "धुंधली फोटो — कम भरोसा जांच (नमूना)",
-    labelEn: "Blurry photo — Low confidence check (sample)",
+    labelHi: "धुंधली फोटो (कम भरोसा)",
+    labelEn: "Blurry Photo (Low Conf)",
   },
 };
 

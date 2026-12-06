@@ -1,0 +1,49 @@
+{
+  "reason_json": {
+    "crop": "टमाटर",
+    "likely_issue": "पर्ण कुंचन विषाणु (Tomato Leaf Curl Virus)",
+    "confidence": "medium",
+    "evidence_in_photo": "पौधे के ऊपरी हिस्से की नई पत्तियां ऊपर की ओर मुड़ी, सिकुड़ी और किनारों से पीली दिख रही हैं।",
+    "low_cost_treatment": [
+      "शुरुआती अवस्था में गंभीर रूप से सिकुड़े पौधों को उखाड़कर खेत से दूर नष्ट करें।",
+      "सफेद मक्खी की निगरानी और रोकथाम के लिए फसल के पास पीले चिपचिपे कार्ड (sticky traps) लगाएं।",
+      "मेड़ों के आसपास के खरपतवार साफ रखें।"
+    ],
+    "do_today": "पत्तों के नीचे सफेद मक्खी की जांच करें और पीले चिपचिपे ट्रैप लगाएं।",
+    "avoid": "संक्रमित पौधे को छूने के बाद बिना हाथ धोए स्वस्थ पौधे न छुएं।",
+    "weather_note": "अगले 48 घंटों में बारिश की संभावना कम (15%) है।",
+    "when_to_consult_expert": "यदि 10% से अधिक पौधों में पत्तियां मुड़ रही हों तो नजदीकी KVK या 1551 पर पूछें।",
+    "kb_refs": [
+      "tomato_leaf_curl"
+    ]
+  },
+  "spoken_text": "टमाटर के ऊपरी पत्तों में पर्ण कुंचन के लक्षण दिख रहे हैं। आज पत्तों के नीचे सफेद मक्खी देखें और पीले चिपचिपे ट्रैप लगाएं। यदि ज्यादा पौधे प्रभावित हों तो 1551 पर पूछें।",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 15,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 15
+      }
+    ],
+    "temp_max_c": [
+      31.0
+    ],
+    "wind_max_kmh": [
+      8.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "hi",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}
