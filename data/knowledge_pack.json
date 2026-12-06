@@ -1,0 +1,136 @@
+[
+  {
+    "id": "tomato_early_blight",
+    "crop": "tomato",
+    "issue": "Early Blight (Alternaria solani)",
+    "aliases": ["early blight", "alternaria", "target spot", "झुलसा", "अगेती झुलसा"],
+    "symptoms": [
+      "Dark brown to black spots with concentric target-like rings on older lower leaves",
+      "Yellowing halo around leaf spots before leaves dry and drop"
+    ],
+    "look_alikes": [
+      "Septoria leaf spot (smaller spots without target rings)",
+      "Bacterial spot (greasy water-soaked spots)"
+    ],
+    "low_cost_steps": [
+      "Remove and destroy heavily infected lower leaves away from the field",
+      "Avoid overhead watering; water near the base of the plant in the morning",
+      "Improve spacing and remove weeds to increase airflow between plants",
+      "Mulch soil surface with clean dry straw to stop soil splash onto leaves"
+    ],
+    "chemical_guidance": "If needed, consult your nearest Krishi Vigyan Kendra (KVK) or call 1551 and always read the product label before applying any fungicide.",
+    "escalation_triggers": [
+      "Spots spread rapidly to upper leaves and stems across more than 25% of plants",
+      "Fruit develops sunken dark leathery lesions near the stem end"
+    ],
+    "status": "needs expert verification",
+    "source_note": "Drafted from standard ICAR/IIHR tomato crop protection extension guidelines; awaiting local KVK/agronomist verification."
+  },
+  {
+    "id": "tomato_late_blight",
+    "crop": "tomato",
+    "issue": "Late Blight (Phytophthora infestans)",
+    "aliases": ["late blight", "phytophthora", "पछेती झुलसा"],
+    "symptoms": [
+      "Large irregular pale-green to dark water-soaked patches on leaves and stems",
+      "White cottony fungal growth visible on the underside of leaves in humid weather"
+    ],
+    "look_alikes": [
+      "Early blight (dry concentric rings rather than wet spreading blotches)",
+      "Frost or sudden cold injury"
+    ],
+    "low_cost_steps": [
+      "Remove and bury or burn badly infected leaves and plants immediately to slow spread",
+      "Stop sprinkler or overhead irrigation and improve field drainage",
+      "Do not work in wet fields while foliage is damp to avoid spreading spores",
+      "Keep field borders clean and remove volunteer tomato or potato plants nearby"
+    ],
+    "chemical_guidance": "Late blight spreads fast in cool wet weather. Contact your local KVK or call Kisan Call Centre 1551 promptly, and follow only label-recommended options.",
+    "escalation_triggers": [
+      "Dark lesions appear on main stems or green fruits",
+      "Cool, cloudy, or rainy conditions persist for more than 24 hours"
+    ],
+    "status": "needs expert verification",
+    "source_note": "Drafted from public ICAR/TNAU extension notes on tomato late blight; awaiting local KVK/agronomist verification."
+  },
+  {
+    "id": "tomato_leaf_curl",
+    "crop": "tomato",
+    "issue": "Tomato Leaf Curl Virus (ToLCV)",
+    "aliases": ["leaf curl", "curl", "virus", "whitefly", "पर्ण कुंचन", "मरोड़िया"],
+    "symptoms": [
+      "Upward or downward curling and cupping of young leaves",
+      "Yellowing leaf margins, crinkled surface, and stunted bushy plant growth"
+    ],
+    "look_alikes": [
+      "Mite damage or broad-mite curling",
+      "Herbicide drift injury or severe heat stress"
+    ],
+    "low_cost_steps": [
+      "Uproot and destroy severely stunted virus-infected plants early so whiteflies do not spread it",
+      "Install yellow sticky traps around the crop canopy to monitor and reduce whiteflies",
+      "Keep field bunds free of host weeds and consider border barrier rows like maize",
+      "Inspect the underside of young leaves early in the morning for tiny whiteflies"
+    ],
+    "chemical_guidance": "Viral disease has no direct cure; only vector management helps. Consult your local KVK or call 1551 and follow product labels if advising any vector control.",
+    "escalation_triggers": [
+      "More than 10% of young plants show severe stunting and curled tops",
+      "Heavy whitefly population persists on undersides of leaves"
+    ],
+    "status": "needs expert verification",
+    "source_note": "Drafted from ICAR-IIHR tomato leaf curl advisory bulletins; awaiting local KVK/agronomist verification."
+  },
+  {
+    "id": "tomato_bacterial_spot",
+    "crop": "tomato",
+    "issue": "Bacterial Spot (Xanthomonas spp.)",
+    "aliases": ["bacterial spot", "black spot", "जीवाणु धब्बा"],
+    "symptoms": [
+      "Small dark brown to black water-soaked spots on leaves that may tear or drop out",
+      "Raised rough scabby spots on green or ripening tomato fruits"
+    ],
+    "look_alikes": [
+      "Early blight (larger concentric-ring spots)",
+      "Bacterial speck (smaller pinpoint specks)"
+    ],
+    "low_cost_steps": [
+      "Remove badly spotted lower leaves carefully when plants are dry",
+      "Avoid touching, pruning, or harvesting plants while foliage is wet from rain or dew",
+      "Use clean seed and rotate out of tomato/chilli fields in the next season",
+      "Water at the soil line rather than splashing leaves"
+    ],
+    "chemical_guidance": "Ask your local KVK or call 1551 for region-approved bacterial management and strictly read product labels before any application.",
+    "escalation_triggers": [
+      "Spots spread onto young shoots and flower clusters",
+      "Repeated rain splashes spread lesions across adjacent rows"
+    ],
+    "status": "needs expert verification",
+    "source_note": "Drafted from public SAU/ICAR tomato disease management sheets; awaiting local KVK/agronomist verification."
+  },
+  {
+    "id": "tomato_healthy",
+    "crop": "tomato",
+    "issue": "Healthy Tomato Foliage",
+    "aliases": ["healthy", "no disease", "normal", "स्वस्थ"],
+    "symptoms": [
+      "Uniform green leaf color with firm stems and no spreading spots or curling",
+      "Normal leaf expansion without wilting or insect webbing"
+    ],
+    "look_alikes": [
+      "Early mild nutrient deficiency (check lower leaf yellowing)",
+      "Temporary midday heat wilting that recovers in the evening"
+    ],
+    "low_cost_steps": [
+      "Continue balanced morning watering near the root zone without wetting leaves",
+      "Inspect undersides of leaves twice a week for early pests or spots",
+      "Keep weeds cleared around the plant base and maintain good airflow"
+    ],
+    "chemical_guidance": "No chemical spray is needed when foliage looks healthy. Call 1551 or visit your local KVK if new symptoms appear.",
+    "escalation_triggers": [
+      "Sudden wilting during cool morning hours",
+      "New yellowing, curling, or dark spots appearing on multiple plants"
+    ],
+    "status": "needs expert verification",
+    "source_note": "Drafted from general ICAR tomato good agricultural practices; awaiting local KVK/agronomist verification."
+  }
+]

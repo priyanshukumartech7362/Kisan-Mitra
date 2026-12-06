@@ -1,0 +1,48 @@
+{
+  "reason_json": {
+    "crop": "Tomato",
+    "likely_issue": "Late Blight",
+    "confidence": "medium",
+    "evidence_in_photo": "Large irregular dark water-soaked patches visible on the leaf.",
+    "low_cost_treatment": [
+      "Remove and bury badly infected leaves away from the crop.",
+      "Stop overhead watering and improve field drainage."
+    ],
+    "do_today": "Do not spray today — high chance of rain (80%) in the next 48 hours.",
+    "avoid": "Avoid spraying before expected rain. Do not work among wet plants.",
+    "weather_note": "Do not spray today — high chance of rain (80%) in the next 48 hours.",
+    "when_to_consult_expert": "Contact your nearest KVK or call 1551 promptly.",
+    "kb_refs": [
+      "tomato_late_blight"
+    ]
+  },
+  "spoken_text": "Your tomato leaf shows signs of late blight. Do not spray today because rain probability is high over the next 48 hours. Remove infected leaves safely and call 1551 or visit your local KVK.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 80,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 80
+      }
+    ],
+    "temp_max_c": [
+      25.0
+    ],
+    "wind_max_kmh": [
+      12.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": true,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

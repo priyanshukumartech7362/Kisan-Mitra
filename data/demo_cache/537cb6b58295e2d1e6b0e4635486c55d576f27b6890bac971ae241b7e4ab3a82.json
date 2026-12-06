@@ -1,0 +1,49 @@
+{
+  "reason_json": {
+    "crop": "Tomato",
+    "likely_issue": "Early Blight",
+    "confidence": "medium",
+    "evidence_in_photo": "Dark brown concentric leaf spots with yellowing margins are visible.",
+    "low_cost_treatment": [
+      "Remove heavily affected lower leaves and dispose of them away from the field.",
+      "Water near the plant base in the morning instead of wetting the foliage.",
+      "Clear nearby weeds to improve airflow between tomato plants."
+    ],
+    "do_today": "Remove damaged lower leaves cleanly and water only at the soil line.",
+    "avoid": "Do not wet leaves in the evening.",
+    "weather_note": "Low rain chance (20%) over the next 48 hours.",
+    "when_to_consult_expert": "If lesions spread to upper shoots or fruits, contact your local KVK or call 1551.",
+    "kb_refs": [
+      "tomato_early_blight"
+    ]
+  },
+  "spoken_text": "Your tomato leaf shows signs of early blight. Remove the spotted lower leaves today and water only near the base. Rain chance is low over the next two days.",
+  "audio_path": null,
+  "weather_summary": {
+    "max_rain_prob_48h": 20,
+    "rain_days": [
+      {
+        "date": "2026-12-06",
+        "rain_prob": 20
+      }
+    ],
+    "temp_max_c": [
+      29.0
+    ],
+    "wind_max_kmh": [
+      9.0
+    ],
+    "available": true
+  },
+  "model_used": "gemini-4-hydrogen",
+  "effective_language": "en",
+  "flags": {
+    "low_confidence": false,
+    "rain_override": false,
+    "wind_flag": false,
+    "weather_unavailable": false,
+    "language_regenerated": false,
+    "used_cache": true,
+    "used_fallback_model": false
+  }
+}

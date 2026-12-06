@@ -1,0 +1,6 @@
+{
+  "name": "Kisan_mitra",
+  "description": "Voice-and-photo crop advisory for Indian smallholder farmers with deterministic safety guardrails and weather-aware spray warnings.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
